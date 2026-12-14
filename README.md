@@ -1,14 +1,40 @@
-# Oi, eu sou o Iran Vilacas 👋 ( ͡ᵔ ͜ʖ ͡ᵔ) - @Iranjuniorcr
+# Olá, eu sou o Iran Vilacas 👋
 
-<a href="https://www.linkedin.com/in/iran-vilacas-0ba99320a/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for -the-badge&logo=linkedin&logoColor=white"/></a>
+### Analista de Desenvolvimento Jr. | Sistemas de Informação
 
-Sou apaixonado por tecnologia! Conserto computadores desde os 10 anos e crio software desde os 13 e foi nessa idade que criei uma cópia de um jogo online em um servidor local usando Java, PHP e MySQL. Gosto de desafios, livros, desenvolver novas tecnologias usando lógica e pensamento analítico.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Iran%20Vilacas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iran-vilacas-0ba99320a/)
 
-Tenho conhecimento em: Go, Python, Pandas, Docker, Kubernetes, MongoDB, Java, MySQL, Jupyter Notebook, Keras, TensorFlow, Django, scikit-learn, Servidores, AWS, GCP, Redes, Cibersegurança, Red Team, HTML, CSS , Git, Linux, MacOS, Windows e SCRUM.
+Sou formado em **Sistemas de Informação pela Estácio (2023–2026)** e atuo com desenvolvimento web, microsserviços, sustentação e integração de sistemas e segurança de aplicações.
 
-Na maioria das vezes, estou programando em Python, que é minha linguagem favorita e me aventurando em Go e Rust no meu tempo livre, essas duas linguagens são as que tenho gostado.l no momento. Minha paixão é me divertir programando, tocando violão, assistindo anime, lendo livros e artigos todos os dias.
+Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou Analista de Sistemas Jr.** em qualquer lugar do Brasil, nos modelos remoto, híbrido ou presencial. Tenho disponibilidade para início imediato.
 
-Vamos tomar um café, estou sempre aberta para aprender coisas novas e discutir ideias malucas. Você pode me encontrar em iranjuniorcr@gmail.com
+📍 Rio das Ostras, RJ, Brasil
 
-Esforce-se e admire o processo!
+## Tecnologias
 
+- **Linguagens:** Java, C#, Python e JavaScript
+- **Back-end e frameworks:** .NET, Spring Boot e Node.js
+- **Front-end:** HTML, CSS, React, React Native e Angular
+- **Bancos de dados:** SQL, PostgreSQL, MySQL, SQL Server, MongoDB e Cassandra
+- **Ferramentas e versionamento:** Git, GitHub e GitLab
+- **Redes:** LAN, WAN, TCP/IP e HTTP(S)
+
+## Experiência
+
+- **Workana (2026):** desenvolvimento de aplicação web para gestão de inventário no varejo, com interface intuitiva e processamento de dados em tempo real.
+- **Gran Service (2024–2025):** desenvolvimento e sustentação de microsserviços e aplicações com Spring Boot, React, React Native e Angular, incluindo integrações com mais de 30 sistemas internos.
+- **iTFLEX (2022–2024):** identificação de vulnerabilidades e implementação de camadas de proteção em aplicações web de alta criticidade, com foco em segurança e conformidade com a LGPD.
+
+## Projetos em destaque
+
+- **[Construindo Hub para Carros](https://github.com/IranVilacas/Construindo-Hub-para-Carros):** hub digital para carros e peças usadas.
+- **[Aplicativo de Relacionamento](https://github.com/IranVilacas/Aplicativo-De-Relacinamento):** projeto de desenvolvimento de aplicativo.
+
+## Além do código
+
+Gosto de tecnologia, anime, livros e violão. Estou sempre aprendendo e aberto a trocar ideias sobre desenvolvimento de software.
+
+## Contato
+
+- **LinkedIn:** [Iran Vilacas](https://www.linkedin.com/in/iran-vilacas-0ba99320a/)
+- **E-mail:** iranjuniorcr@gmail.com
