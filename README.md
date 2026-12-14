@@ -27,6 +27,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 
 ## Projetos em destaque
 
+- **[Site Portfólio](https://iranvilacas.github.io/iran-vilacas-portfolio/):** portfólio pessoal com experiência, tecnologias e projetos em destaque ([código](https://github.com/IranVilacas/iran-vilacas-portfolio)).
 - **[Inventory API — Spring Boot](https://github.com/IranVilacas/inventory-api-springboot):** API REST de gestão de inventário para varejo com Java 21, Spring Boot, JPA, testes automatizados, Docker e CI.
 - **[Support Ticket System](https://github.com/IranVilacas/support-ticket-system):** sistema full stack de chamados de suporte de TI com ASP.NET Core, React, TypeScript, JWT, testes e Docker.
 - **[Python Report Automation](https://github.com/IranVilacas/python-report-automation):** automação em Python para relatórios de vendas e estoque com CSV/SQLite, Excel, HTML, alertas, logs e testes.
