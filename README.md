@@ -27,6 +27,8 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 
 ## Projetos em destaque
 
+- **[Inventory API — Spring Boot](https://github.com/IranVilacas/inventory-api-springboot):** API REST de gestão de inventário para varejo com Java 21, Spring Boot, JPA, testes automatizados, Docker e CI.
+- **[Kali Linux Tools Guide](https://github.com/IranVilacas/kali-linux-tools-guide):** guia em português das ferramentas do Kali Linux, com utilidades, comandos, vídeos, documentos, PDFs e laboratórios de estudo autorizado.
 - **[Construindo Hub para Carros](https://github.com/IranVilacas/Construindo-Hub-para-Carros):** hub digital para carros e peças usadas.
 - **[Aplicativo de Relacionamento](https://github.com/IranVilacas/Aplicativo-De-Relacinamento):** projeto de desenvolvimento de aplicativo.
 
