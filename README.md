@@ -16,9 +16,9 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 | Frente | Evidência neste perfil |
 |---|---|
 | **Java / Spring Boot / integrações** | APIs REST com Java 21 e Spring Boot 3 ([Inventory API](https://github.com/IranVilacas/inventory-api-springboot), [Scheduling API](https://github.com/IranVilacas/scheduling-api-springboot)) + experiência com microsserviços e integrações entre mais de 30 sistemas internos |
-| **C# / .NET** | [Support Ticket System](https://github.com/IranVilacas/support-ticket-system) — ASP.NET Core (.NET 8), Entity Framework Core, JWT, React + TypeScript |
+| **C# / .NET** | [Support Ticket System](https://github.com/IranVilacas/support-ticket-system) e [Fiscal NFSe/NFCe — .NET + Kafka](https://github.com/IranVilacas/fiscal-nfse-nfce-dotnet-kafka) — ASP.NET Core (.NET 8), Entity Framework Core, SQL Server, Kafka/Transactional Outbox, JWT e testes xUnit |
 | **Python / automação de dados** | [Python Report Automation](https://github.com/IranVilacas/python-report-automation) e [Python Data Automation](https://github.com/IranVilacas/python-data-automation) — CSV/SQLite, validação, relatórios e alertas |
-| **Front-end (Angular / React / TypeScript)** | Angular na experiência profissional (Gran Service); projetos públicos em React + TypeScript ([Public API Dashboard](https://github.com/IranVilacas/public-api-dashboard-react), [Support Ticket System](https://github.com/IranVilacas/support-ticket-system)) |
+| **Front-end (Angular / React / TypeScript)** | [Angular + Python Orders Dashboard](https://github.com/IranVilacas/angular-python-orders-dashboard) — Angular/TypeScript + API REST Python/SQLite; Angular também na experiência profissional (Gran Service) e projetos em React + TypeScript ([Public API Dashboard](https://github.com/IranVilacas/public-api-dashboard-react)) |
 | **SQL / bancos de dados** | SQL com PostgreSQL, MySQL e SQL Server; nos projetos públicos, PostgreSQL, SQLite e H2 |
 | **Suporte, testes, CI e Docker** | Sustentação de sistemas no varejo + projetos com testes automatizados, GitHub Actions e Docker/Docker Compose |
 
@@ -31,6 +31,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 
 ### C# / .NET
 
+- **[Fiscal NFSe/NFCe — .NET + Kafka](https://github.com/IranVilacas/fiscal-nfse-nfce-dotnet-kafka):** simulação educacional de emissão NFSe/NFCe com ASP.NET Core (.NET 8), validação JSON/XML, idempotência, SQL Server/EF Core, Kafka com Transactional Outbox, testes xUnit, Docker Compose e CI. Não emite documento fiscal real.
 - **[Support Ticket System](https://github.com/IranVilacas/support-ticket-system):** sistema full stack de chamados de suporte de TI com ASP.NET Core (.NET 8), Entity Framework Core, autenticação JWT, front-end em React + Vite + TypeScript, SQLite/PostgreSQL, testes de integração da API, Docker/Docker Compose e CI. Nasceu da experiência com sustentação e integrações de sistemas no varejo.
 
 ### Python / dados e automação
@@ -40,6 +41,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 
 ### Front-end / mobile
 
+- **[Angular + Python Orders Dashboard](https://github.com/IranVilacas/angular-python-orders-dashboard):** dashboard full stack de pedidos com Angular + TypeScript, API REST em Python, SQLite, fluxo de status validado, testes automatizados e CI.
 - **[Public API Dashboard — React](https://github.com/IranVilacas/public-api-dashboard-react):** dashboard em React + TypeScript que consome API pública (JSONPlaceholder), com busca, filtros, ordenação, testes e CI.
 - **[Vínculo](https://github.com/IranVilacas/vinculo-app):** MVP de aplicativo em React Native + Expo + TypeScript, com autenticação, perfis, likes/matches, mensagens e integração com Supabase (Auth, banco com RLS e Realtime).
 
