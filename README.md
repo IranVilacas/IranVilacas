@@ -27,6 +27,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 
 ## Projetos em destaque
 
+- **[Ecos de Aurélia — RPG](https://github.com/IranVilacas/ecos-de-aurelia-rpg):** jogo RPG em React Native/Expo para Android, iOS e web, com história, cenários, batalhas por turno, missões, inventário, escolhas e save local.
 - **[Scheduling API — Spring Boot](https://github.com/IranVilacas/scheduling-api-springboot):** API de agendamento com Java 21, Spring Boot, regra de conflito de horário, testes, Docker e PostgreSQL.
 - **[Public API Dashboard — React](https://github.com/IranVilacas/public-api-dashboard-react):** dashboard React + TypeScript consumindo API pública, com busca, filtros, ordenação e testes.
 - **[Python Data Automation](https://github.com/IranVilacas/python-data-automation):** automação Python de limpeza de CSV, SQLite idempotente e relatórios, com testes.
