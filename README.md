@@ -27,6 +27,10 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 
 ## Projetos em destaque
 
+- **[Scheduling API — Spring Boot](https://github.com/IranVilacas/scheduling-api-springboot):** API de agendamento com Java 21, Spring Boot, regra de conflito de horário, testes, Docker e PostgreSQL.
+- **[Public API Dashboard — React](https://github.com/IranVilacas/public-api-dashboard-react):** dashboard React + TypeScript consumindo API pública, com busca, filtros, ordenação e testes.
+- **[Python Data Automation](https://github.com/IranVilacas/python-data-automation):** automação Python de limpeza de CSV, SQLite idempotente e relatórios, com testes.
+- **[Defensive Security Lab Scanner](https://github.com/IranVilacas/defensive-security-lab-scanner):** scanner defensivo só para laboratório próprio/localhost, headers, logs, checklist OWASP e testes.
 - **[Site Portfólio](https://iranvilacas.github.io/iran-vilacas-portfolio/):** portfólio pessoal com experiência, tecnologias e projetos em destaque ([código](https://github.com/IranVilacas/iran-vilacas-portfolio)).
 - **[Inventory API — Spring Boot](https://github.com/IranVilacas/inventory-api-springboot):** API REST de gestão de inventário para varejo com Java 21, Spring Boot, JPA, testes automatizados, Docker e CI.
 - **[Support Ticket System](https://github.com/IranVilacas/support-ticket-system):** sistema full stack de chamados de suporte de TI com ASP.NET Core, React, TypeScript, JWT, testes e Docker.
