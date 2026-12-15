@@ -3,48 +3,78 @@
 ### Analista de Desenvolvimento Jr. | Sistemas de Informação
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Iran%20Vilacas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iran-vilacas-0ba99320a/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-iranvilacas.github.io-0f766e?style=for-the-badge)](https://iranvilacas.github.io/iran-vilacas-portfolio/)
 
-Sou formado em **Sistemas de Informação pela Estácio (2023–2026)** e atuo com desenvolvimento web, microsserviços, sustentação e integração de sistemas e segurança de aplicações.
+Sou formado em **Sistemas de Informação pela Estácio (2023–2026)**, com atuação em desenvolvimento web, microsserviços, **sustentação e integração de sistemas** e segurança de aplicações. Na Gran Service, trabalhei com Spring Boot no back-end e React, React Native e **Angular** no front-end, incluindo **integrações com mais de 30 sistemas internos** e sustentação de software usado por centenas de colaboradores em rede varejista de grande porte.
 
 Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou Analista de Sistemas Jr.** em qualquer lugar do Brasil, nos modelos remoto, híbrido ou presencial. Tenho disponibilidade para início imediato.
 
 📍 Rio das Ostras, RJ, Brasil
 
+## Mapa rápido para recrutadores
+
+| Frente | Evidência neste perfil |
+|---|---|
+| **Java / Spring Boot / integrações** | APIs REST com Java 21 e Spring Boot 3 ([Inventory API](https://github.com/IranVilacas/inventory-api-springboot), [Scheduling API](https://github.com/IranVilacas/scheduling-api-springboot)) + experiência com microsserviços e integrações entre mais de 30 sistemas internos |
+| **C# / .NET** | [Support Ticket System](https://github.com/IranVilacas/support-ticket-system) — ASP.NET Core (.NET 8), Entity Framework Core, JWT, React + TypeScript |
+| **Python / automação de dados** | [Python Report Automation](https://github.com/IranVilacas/python-report-automation) e [Python Data Automation](https://github.com/IranVilacas/python-data-automation) — CSV/SQLite, validação, relatórios e alertas |
+| **Front-end (Angular / React / TypeScript)** | Angular na experiência profissional (Gran Service); projetos públicos em React + TypeScript ([Public API Dashboard](https://github.com/IranVilacas/public-api-dashboard-react), [Support Ticket System](https://github.com/IranVilacas/support-ticket-system)) |
+| **SQL / bancos de dados** | SQL com PostgreSQL, MySQL e SQL Server; nos projetos públicos, PostgreSQL, SQLite e H2 |
+| **Suporte, testes, CI e Docker** | Sustentação de sistemas no varejo + projetos com testes automatizados, GitHub Actions e Docker/Docker Compose |
+
+## Projetos em destaque, por stack
+
+### Java / Spring Boot
+
+- **[Inventory API — Spring Boot](https://github.com/IranVilacas/inventory-api-springboot):** API REST de gestão de inventário para varejo com Java 21, Spring Boot 3, validação de dados, controle de movimentação de estoque, PostgreSQL (perfil próprio) / H2, testes unitários e de integração (Mockito, MockMvc), Docker e CI no GitHub Actions.
+- **[Scheduling API — Spring Boot](https://github.com/IranVilacas/scheduling-api-springboot):** API REST de agendamento com Java 21 e Spring Boot 3, regra de não conflito de horário, PostgreSQL / H2, testes unitários e de integração, Docker/Docker Compose e CI.
+
+### C# / .NET
+
+- **[Support Ticket System](https://github.com/IranVilacas/support-ticket-system):** sistema full stack de chamados de suporte de TI com ASP.NET Core (.NET 8), Entity Framework Core, autenticação JWT, front-end em React + Vite + TypeScript, SQLite/PostgreSQL, testes de integração da API, Docker/Docker Compose e CI. Nasceu da experiência com sustentação e integrações de sistemas no varejo.
+
+### Python / dados e automação
+
+- **[Python Report Automation](https://github.com/IranVilacas/python-report-automation):** automação que lê vendas/estoque de CSV ou SQLite, valida registros, detecta estoque baixo e vendas fora do padrão e gera relatórios em Excel, HTML e CSV, com logs estruturados, testes e CI.
+- **[Python Data Automation](https://github.com/IranVilacas/python-data-automation):** pipeline CSV → SQLite → relatório, com limpeza/validação de dados, carga idempotente, testes e CI.
+
+### Front-end / mobile
+
+- **[Public API Dashboard — React](https://github.com/IranVilacas/public-api-dashboard-react):** dashboard em React + TypeScript que consome API pública (JSONPlaceholder), com busca, filtros, ordenação, testes e CI.
+- **[Vínculo](https://github.com/IranVilacas/vinculo-app):** MVP de aplicativo em React Native + Expo + TypeScript, com autenticação, perfis, likes/matches, mensagens e integração com Supabase (Auth, banco com RLS e Realtime).
+
+### Segurança e estudos
+
+- **[Defensive Security Lab Scanner](https://github.com/IranVilacas/defensive-security-lab-scanner):** auditoria defensiva de hardening só para localhost/laboratório próprio — headers HTTP, configuração, detecção em logs e checklist OWASP Top 10 — em Python, com testes e CI.
+- **[Kali Linux Tools Guide](https://github.com/IranVilacas/kali-linux-tools-guide):** guia em português das ferramentas do Kali Linux, com utilidades, comandos, vídeos, documentos e laboratórios de estudo autorizado.
+
+### Portfólio e outros
+
+- **[Site Portfólio](https://iranvilacas.github.io/iran-vilacas-portfolio/):** portfólio pessoal com experiência, tecnologias e projetos ([código](https://github.com/IranVilacas/iran-vilacas-portfolio)).
+- **[Ecos de Aurélia — RPG](https://github.com/IranVilacas/ecos-de-aurelia-rpg):** jogo RPG em React Native/Expo para Android, iOS e web, com história, batalhas por turno, missões, inventário e save local.
+
 ## Tecnologias
 
-- **Linguagens:** Java, C#, Python e JavaScript
-- **Back-end e frameworks:** .NET, Spring Boot e Node.js
-- **Front-end:** HTML, CSS, React, React Native e Angular
-- **Bancos de dados:** SQL, PostgreSQL, MySQL, SQL Server, MongoDB e Cassandra
+- **Linguagens:** Java, C#, Python, JavaScript e TypeScript
+- **Back-end e frameworks:** Spring Boot, .NET (ASP.NET Core, Entity Framework Core) e Node.js
+- **Front-end e mobile:** Angular, React, React Native, HTML e CSS
+- **Bancos de dados:** SQL, PostgreSQL, MySQL, SQL Server, SQLite, MongoDB e Cassandra
+- **Qualidade e infra:** testes automatizados, Docker, Docker Compose e CI com GitHub Actions
 - **Ferramentas e versionamento:** Git, GitHub e GitLab
 - **Redes:** LAN, WAN, TCP/IP e HTTP(S)
 
 ## Experiência
 
 - **Workana (2026):** desenvolvimento de aplicação web para gestão de inventário no varejo, com interface intuitiva e processamento de dados em tempo real.
-- **Gran Service (2024–2025):** desenvolvimento e sustentação de microsserviços e aplicações com Spring Boot, React, React Native e Angular, incluindo integrações com mais de 30 sistemas internos.
+- **Gran Service (2024–2025):** desenvolvimento e sustentação de microsserviços e aplicações com Spring Boot, React, React Native e Angular, incluindo integrações com mais de 30 sistemas internos e sustentação de software de atendimento usado por centenas de colaboradores em rede varejista de grande porte.
 - **iTFLEX (2022–2024):** identificação de vulnerabilidades e implementação de camadas de proteção em aplicações web de alta criticidade, com foco em segurança e conformidade com a LGPD.
 
-## Projetos em destaque
+## Idiomas
 
-- **[Ecos de Aurélia — RPG](https://github.com/IranVilacas/ecos-de-aurelia-rpg):** jogo RPG em React Native/Expo para Android, iOS e web, com história, cenários, batalhas por turno, missões, inventário, escolhas e save local.
-- **[Scheduling API — Spring Boot](https://github.com/IranVilacas/scheduling-api-springboot):** API de agendamento com Java 21, Spring Boot, regra de conflito de horário, testes, Docker e PostgreSQL.
-- **[Public API Dashboard — React](https://github.com/IranVilacas/public-api-dashboard-react):** dashboard React + TypeScript consumindo API pública, com busca, filtros, ordenação e testes.
-- **[Python Data Automation](https://github.com/IranVilacas/python-data-automation):** automação Python de limpeza de CSV, SQLite idempotente e relatórios, com testes.
-- **[Defensive Security Lab Scanner](https://github.com/IranVilacas/defensive-security-lab-scanner):** scanner defensivo só para laboratório próprio/localhost, headers, logs, checklist OWASP e testes.
-- **[Site Portfólio](https://iranvilacas.github.io/iran-vilacas-portfolio/):** portfólio pessoal com experiência, tecnologias e projetos em destaque ([código](https://github.com/IranVilacas/iran-vilacas-portfolio)).
-- **[Inventory API — Spring Boot](https://github.com/IranVilacas/inventory-api-springboot):** API REST de gestão de inventário para varejo com Java 21, Spring Boot, JPA, testes automatizados, Docker e CI.
-- **[Support Ticket System](https://github.com/IranVilacas/support-ticket-system):** sistema full stack de chamados de suporte de TI com ASP.NET Core, React, TypeScript, JWT, testes e Docker.
-- **[Python Report Automation](https://github.com/IranVilacas/python-report-automation):** automação em Python para relatórios de vendas e estoque com CSV/SQLite, Excel, HTML, alertas, logs e testes.
-- **[Kali Linux Tools Guide](https://github.com/IranVilacas/kali-linux-tools-guide):** guia em português das ferramentas do Kali Linux, com utilidades, comandos, vídeos, documentos, PDFs e laboratórios de estudo autorizado.
-- **[Construindo Hub para Carros](https://github.com/IranVilacas/Construindo-Hub-para-Carros):** hub digital para carros e peças usadas.
-- **[Aplicativo de Relacionamento](https://github.com/IranVilacas/Aplicativo-De-Relacinamento):** projeto de desenvolvimento de aplicativo.
-
-## Além do código
-
-Gosto de tecnologia, anime, livros e violão. Estou sempre aprendendo e aberto a trocar ideias sobre desenvolvimento de software.
+Português fluente · Inglês intermediário · Espanhol intermediário
 
 ## Contato
 
 - **LinkedIn:** [Iran Vilacas](https://www.linkedin.com/in/iran-vilacas-0ba99320a/)
+- **Portfólio:** [iranvilacas.github.io/iran-vilacas-portfolio](https://iranvilacas.github.io/iran-vilacas-portfolio/)
 - **E-mail:** iranjuniorcr@gmail.com
