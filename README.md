@@ -21,6 +21,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 | **Front-end (Angular / React / TypeScript)** | [Angular + Python Orders Dashboard](https://github.com/IranVilacas/angular-python-orders-dashboard) — Angular/TypeScript + API REST Python/SQLite; Angular também na experiência profissional (Gran Service) e projetos em React + TypeScript ([Public API Dashboard](https://github.com/IranVilacas/public-api-dashboard-react)) |
 | **SQL / bancos de dados** | SQL com PostgreSQL, MySQL e SQL Server; nos projetos públicos, PostgreSQL, SQLite e H2 |
 | **Suporte, testes, CI e Docker** | Sustentação de sistemas no varejo + projetos com testes automatizados, GitHub Actions e Docker/Docker Compose |
+| **Formação complementar (Alura)** | Trilhas concluídas em Java/Spring, microsserviços com RabbitMQ/Kafka, inteligência artificial e cibersegurança — [certificado completo](https://cursos.alura.com.br/user/sk-juniorcr-/fullCertificate/26cb75248b8cde04036d0aa21f623898) |
 
 ## Projetos em destaque, por stack
 
@@ -64,9 +65,27 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 - **Back-end e frameworks:** Spring Boot, .NET (ASP.NET Core, Entity Framework Core) e Node.js
 - **Front-end e mobile:** Angular, React, React Native, HTML e CSS
 - **Bancos de dados:** SQL, PostgreSQL, MySQL, SQL Server, SQLite, MongoDB e Cassandra
+- **Mensageria e microsserviços:** arquitetura de microsserviços, RabbitMQ e Kafka
+- **Inteligência artificial:** LangChain, LangGraph, RAG, embeddings, busca semântica, agentes/multiagentes, Hugging Face e automação com n8n/Make
+- **Cibersegurança:** AppSec, OWASP Top 10, segurança de APIs/DevSecOps, modelagem de ameaças, criptografia, IAM, segurança em nuvem, Zero Trust e Kali Linux
 - **Qualidade e infra:** testes automatizados, Docker, Docker Compose e CI com GitHub Actions
 - **Ferramentas e versionamento:** Git, GitHub e GitLab
 - **Redes:** LAN, WAN, TCP/IP e HTTP(S)
+
+## Formação complementar e certificação
+
+### Alura — trilhas em Java, Spring, IA e cibersegurança
+
+Certificado de conclusão de cursos e trilhas na **Alura** (período de 10/10/2025 a 19/10/2026), com formação complementar em:
+
+- **Java e Spring:** Java com Orientação a Objetos (36h), Praticando Java (38h), Java Web com Spring Boot (40h), Java e Spring Boot (32h), Boas Práticas em Java (30h), Spring Security (40h) e Spring WebFlux/Spring Batch (18h)
+- **Microsserviços e mensageria:** arquitetura de microsserviços com Java e Spring, mensageria com **RabbitMQ** e **Kafka**, IaC com CDK e deploy na AWS (trilha de 38h)
+- **Back-end (166h):** APIs REST, Swagger, testes de integração, arquitetura de software, padrões de integração em sistemas distribuídos, Python e PHP
+- **Inteligência artificial (93h):** LangChain, LangGraph, RAG com LLMs, agentes/multiagentes, Hugging Face, Copilot Studio e automação com n8n/Make
+- **Cibersegurança (282h):** AppSec, OWASP Top 10, segurança de APIs e DevSecOps, modelagem de ameaças, criptografia, IAM, segurança em nuvem, Zero Trust, containers/Kubernetes e Kali Linux
+- **Front-end (88h), DevOps (36h) e Dados (12h):** HTML/CSS, JavaScript, Docker, GitHub Actions e PostgreSQL
+
+🔗 [Ver certificado completo na Alura](https://cursos.alura.com.br/user/sk-juniorcr-/fullCertificate/26cb75248b8cde04036d0aa21f623898)
 
 ## Experiência
 
