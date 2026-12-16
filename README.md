@@ -54,6 +54,9 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 
 - **[Site Portfólio](https://iranvilacas.github.io/iran-vilacas-portfolio/):** portfólio pessoal com experiência, tecnologias e projetos ([código](https://github.com/IranVilacas/iran-vilacas-portfolio)).
 - **[Ecos de Aurélia — RPG](https://github.com/IranVilacas/ecos-de-aurelia-rpg):** jogo RPG em React Native/Expo para Android, iOS e web, com história, batalhas por turno, missões, inventário e save local.
+- **[Torres do Eclipse](https://github.com/IranVilacas/torres-do-eclipse):** jogo de batalha de cartas e torres em tempo real, com coleção de cartas, arenas, progressão e modo online preparado por código de sala.
+- **[AniLivre](https://github.com/IranVilacas/anime-app):** app de descoberta de animes com catálogo legal via AniList, busca, favoritos e versão web/PWA ([site](https://iranvilacas.github.io/anime-app/)).
+- **[Panam Assistente](https://github.com/IranVilacas/panam-assistente-ia):** assistente de IA pessoal com agentes especialistas, memória e tarefas locais, geração de jogos/sites/currículos e integrações com aprovação humana.
 
 ## Tecnologias
 
