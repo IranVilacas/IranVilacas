@@ -64,6 +64,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 - **[Torres do Eclipse](https://github.com/IranVilacas/torres-do-eclipse):** jogo de batalha de cartas e torres em tempo real, com coleção de cartas, arenas, progressão e modo online preparado por código de sala.
 - **[Neon Dungeon — Roguelike](https://github.com/IranVilacas/neon-dungeon-roguelike):** roguelike por turno jogável no navegador em HTML/CSS/JS puros, com dungeon procedural, combate, inventário, save local e 21 testes do núcleo do jogo.
 - **[Orbit Game Launcher](https://github.com/IranVilacas/orbit-game-launcher):** launcher e biblioteca de jogos original para PC/web em HTML/CSS/JS puros — busca, favoritos, tempo jogado, estatísticas e exportar/importar JSON, sem emulação.
+- **[Peste Negra](https://github.com/IranVilacas/peste-negra):** portfólio pessoal original em estilo terminal/cyberpunk em HTML/CSS/JS puros — terminal interativo no navegador, grade de projetos com filtros e busca, efeito de digitação e 8 testes automatizados.
 - **[AniLivre](https://github.com/IranVilacas/anime-app):** app de descoberta de animes com catálogo legal via AniList, busca, favoritos e versão web/PWA ([site](https://iranvilacas.github.io/anime-app/)).
 - **[Panam Assistente](https://github.com/IranVilacas/panam-assistente-ia):** assistente de IA pessoal com agentes especialistas, memória e tarefas locais, geração de jogos/sites/currículos e integrações com aprovação humana.
 
