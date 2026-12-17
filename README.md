@@ -20,6 +20,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 | **Python / automação de dados** | [Python Report Automation](https://github.com/IranVilacas/python-report-automation) e [Python Data Automation](https://github.com/IranVilacas/python-data-automation) — CSV/SQLite, validação, relatórios e alertas |
 | **Front-end (Angular / React / TypeScript)** | [Angular + Python Orders Dashboard](https://github.com/IranVilacas/angular-python-orders-dashboard) — Angular/TypeScript + API REST Python/SQLite; Angular também na experiência profissional (Gran Service) e projetos em React + TypeScript ([Public API Dashboard](https://github.com/IranVilacas/public-api-dashboard-react)) |
 | **SQL / bancos de dados** | SQL com PostgreSQL, MySQL e SQL Server; nos projetos públicos, PostgreSQL, SQLite e H2 |
+| **Cibersegurança / sistemas financeiros** | [Banking Security Failure Lab](https://github.com/IranVilacas/banking-security-failure-lab) (falhas bancárias simuladas e correções), [Cybersecurity Defense Toolkit](https://github.com/IranVilacas/cybersecurity-defense-toolkit) (defesa/OWASP) e [Benefits Card Platform](https://github.com/IranVilacas/benefits-card-platform) (benefícios corporativos simulados, inspirado no domínio da Alelo) — Python, testes automatizados |
 | **Suporte, testes, CI e Docker** | Sustentação de sistemas no varejo + projetos com testes automatizados, GitHub Actions e Docker/Docker Compose |
 | **Formação complementar (Alura)** | Trilhas concluídas em Java/Spring, microsserviços com RabbitMQ/Kafka, inteligência artificial e cibersegurança — [certificado completo](https://cursos.alura.com.br/user/sk-juniorcr-/fullCertificate/26cb75248b8cde04036d0aa21f623898) |
 
@@ -49,6 +50,9 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 ### Segurança e estudos
 
 - **[Defensive Security Lab Scanner](https://github.com/IranVilacas/defensive-security-lab-scanner):** auditoria defensiva de hardening só para localhost/laboratório próprio — headers HTTP, configuração, detecção em logs e checklist OWASP Top 10 — em Python, com testes e CI.
+- **[Banking Security Failure Lab](https://github.com/IranVilacas/banking-security-failure-lab):** laboratório defensivo e simulado de falhas comuns em sistemas bancários (saldo negativo, duplicidade/idempotência, autorização) com as correções aplicadas, documentação falha → correção e testes automatizados.
+- **[Cybersecurity Defense Toolkit](https://github.com/IranVilacas/cybersecurity-defense-toolkit):** ferramentas defensivas em Python — senhas com hash forte, validação de entrada, headers de segurança e checklist OWASP — com testes automatizados.
+- **[Benefits Card Platform](https://github.com/IranVilacas/benefits-card-platform):** plataforma simulada de benefícios corporativos inspirada no domínio de empresas como a Alelo (sem vínculo): cartões, saldos por categoria, regras de uso e extrato, com testes automatizados.
 - **[Kali Linux Tools Guide](https://github.com/IranVilacas/kali-linux-tools-guide):** guia em português das ferramentas do Kali Linux, com utilidades, comandos, vídeos, documentos e laboratórios de estudo autorizado.
 
 ### Portfólio e outros
