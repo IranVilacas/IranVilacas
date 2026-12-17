@@ -54,6 +54,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 - **[Cybersecurity Defense Toolkit](https://github.com/IranVilacas/cybersecurity-defense-toolkit):** ferramentas defensivas em Python — senhas com hash forte, validação de entrada, headers de segurança e checklist OWASP — com testes automatizados.
 - **[Benefits Card Platform](https://github.com/IranVilacas/benefits-card-platform):** plataforma simulada de benefícios corporativos inspirada no domínio de empresas como a Alelo (sem vínculo): cartões, saldos por categoria, regras de uso e extrato, com testes automatizados.
 - **[Food Benefit Security & Resilience Lab](https://github.com/IranVilacas/food-benefit-security-resilience-lab):** laboratório dedicado ao benefício alimentação (sem vínculo/marca): gasto duplo, retry/idempotência, lote de crédito duplicado, separação alimentação × refeição, força bruta de PIN, IDOR, timeout/circuit breaker, estorno único, conciliação e auditoria — falhas simuladas com soluções e 12 testes automatizados.
+- **[Secure Password Vault Lab](https://github.com/IranVilacas/secure-password-vault-lab):** cofre de senhas local e educacional em Python (somente biblioteca padrão), com criptografia autenticada, derivação de chave forte, CLI, gerador e medidor de senhas — 47 testes automatizados.
 - **[Kali Linux Tools Guide](https://github.com/IranVilacas/kali-linux-tools-guide):** guia em português das ferramentas do Kali Linux, com utilidades, comandos, vídeos, documentos e laboratórios de estudo autorizado.
 
 ### Portfólio e outros
@@ -61,6 +62,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 - **[Site Portfólio](https://iranvilacas.github.io/iran-vilacas-portfolio/):** portfólio pessoal com experiência, tecnologias e projetos ([código](https://github.com/IranVilacas/iran-vilacas-portfolio)).
 - **[Ecos de Aurélia — RPG](https://github.com/IranVilacas/ecos-de-aurelia-rpg):** jogo RPG em React Native/Expo para Android, iOS e web, com história, batalhas por turno, missões, inventário e save local.
 - **[Torres do Eclipse](https://github.com/IranVilacas/torres-do-eclipse):** jogo de batalha de cartas e torres em tempo real, com coleção de cartas, arenas, progressão e modo online preparado por código de sala.
+- **[Neon Dungeon — Roguelike](https://github.com/IranVilacas/neon-dungeon-roguelike):** roguelike por turno jogável no navegador em HTML/CSS/JS puros, com dungeon procedural, combate, inventário, save local e 21 testes do núcleo do jogo.
 - **[AniLivre](https://github.com/IranVilacas/anime-app):** app de descoberta de animes com catálogo legal via AniList, busca, favoritos e versão web/PWA ([site](https://iranvilacas.github.io/anime-app/)).
 - **[Panam Assistente](https://github.com/IranVilacas/panam-assistente-ia):** assistente de IA pessoal com agentes especialistas, memória e tarefas locais, geração de jogos/sites/currículos e integrações com aprovação humana.
 
