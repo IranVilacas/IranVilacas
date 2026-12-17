@@ -60,6 +60,7 @@ Busco oportunidades como **Analista de Desenvolvimento Jr., Desenvolvedor Jr. ou
 ### Portfólio e outros
 
 - **[Site Portfólio](https://iranvilacas.github.io/iran-vilacas-portfolio/):** portfólio pessoal com experiência, tecnologias e projetos ([código](https://github.com/IranVilacas/iran-vilacas-portfolio)).
+- **[Santuários de Éter](https://github.com/IranVilacas/santuarios-de-eter):** arena estratégica original em tempo real (cartas, éter e torres) jogável no navegador, com IA tática, coleção com upgrade transacional de cartas, partículas/som e servidor autoritativo (tick 20 Hz) — [jogar](https://iranvilacas.github.io/santuarios-de-eter/).
 - **[Ecos de Aurélia — RPG](https://github.com/IranVilacas/ecos-de-aurelia-rpg):** jogo RPG em React Native/Expo para Android, iOS e web, com história, batalhas por turno, missões, inventário e save local.
 - **[Torres do Eclipse](https://github.com/IranVilacas/torres-do-eclipse):** jogo de batalha de cartas e torres em tempo real, com coleção de cartas, arenas, progressão e modo online preparado por código de sala.
 - **[Neon Dungeon — Roguelike](https://github.com/IranVilacas/neon-dungeon-roguelike):** roguelike por turno jogável no navegador em HTML/CSS/JS puros, com dungeon procedural, combate, inventário, save local e 21 testes do núcleo do jogo.
